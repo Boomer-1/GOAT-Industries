@@ -14,7 +14,6 @@ public final class DependencyCatalog {
         new AddonRequirement("MomoTech", "MomoTech"),
         new AddonRequirement("LiteXpansion", "LiteXpansion"),
         new AddonRequirement("Galactifun", "Galactifun"),
-        new AddonRequirement("Tsingshan Technology", "TsingshanTechnology-Fixed"),
         new AddonRequirement("Ultimate Generators 2", "UltimateGenerators2"),
         new AddonRequirement("FNAmplifications", "FNAmplifications"),
         new AddonRequirement("DankTech2", "DankTech2"),
@@ -63,6 +62,7 @@ public final class DependencyCatalog {
         add(items, "InfinityExpansion2", "Void Smeltery", "IE_VOID_SMELTERY");
         add(items, "InfinityExpansion2", "Void Quarry", "IE_QUARRY_3");
         add(items, "InfinityExpansion2", "Void Capacitor", "IE_VOID_CAPACITOR");
+        add(items, "InfinityExpansion2", "Infinity Panel", "IE_INFINITY_PANEL");
 
         add(items, "TranscEndence", "Daxi (S) - Strength", "DAXI_STRENGTH");
         add(items, "TranscEndence", "Daxi (A) - Absorption", "DAXI_ABSORPTION");
@@ -105,7 +105,6 @@ public final class DependencyCatalog {
         add(items, "Galactifun", "Diamond Anvil Cell", "DIAMOND_ANVIL_CELL");
         add(items, "Galactifun", "Stargate Controller", "STARGATE_CONTROLLER");
 
-        add(items, "Tsingshan Technology", "PRO Generator", "QS_PRO_FADIANJI_FDL");
         add(items, "Laboratory", "Laser Drill", "LAB_LASER_DRILL");
 
         add(items, "Ultimate Generators 2", "LAMBDA-λ Electricity Storage", "LAMBDA_ELECTRICITY_STORAGE");
