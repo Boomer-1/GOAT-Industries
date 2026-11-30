@@ -22,7 +22,7 @@ public final class UniversalPowerCore {
 
     private static final List<String> RECIPE_IDS = List.of(
         "IE_INFINITY_CAPACITOR",
-        "QS_PRO_FADIANJI_FDL",
+        "IE_INFINITY_PANEL",
         "SUPREME_SUPREME_CAPACITOR",
         "SUPREME_SUPREME_GENERATOR",
         "LAMBDA_ELECTRICITY_STORAGE",
