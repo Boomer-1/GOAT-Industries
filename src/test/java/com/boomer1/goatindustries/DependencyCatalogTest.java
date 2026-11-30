@@ -11,8 +11,8 @@ import org.junit.jupiter.api.Test;
 class DependencyCatalogTest {
 
     @Test
-    void catalogContainsAllFourteenAddons() {
-        assertEquals(14, DependencyCatalog.addons().size());
+    void catalogContainsAllThirteenAddons() {
+        assertEquals(13, DependencyCatalog.addons().size());
 
         Set<String> addonNames = new HashSet<>();
         DependencyCatalog.addons().forEach(addon -> assertTrue(addonNames.add(addon.name()),
@@ -53,6 +53,7 @@ class DependencyCatalogTest {
         assertHasItem("InfinityExpansion2", "IE_VOID_SMELTERY");
         assertHasItem("InfinityExpansion2", "IE_QUARRY_3");
         assertHasItem("InfinityExpansion2", "IE_VOID_CAPACITOR");
+        assertHasItem("InfinityExpansion2", "IE_INFINITY_PANEL");
     }
 
     @Test
