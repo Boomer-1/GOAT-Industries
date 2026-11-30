@@ -21,3 +21,5 @@ There are 13 other addons that must be installed on the server. Put the JAR file
 13. Laboratory
 
 This addon was built against Paper 1.21.x using the Slimefun Gugu Project source files, recompiled from each respective GitHub repository. While I have not tested this addon outside of that scenario, if the item IDs have not changed on your server from the original English versions, in theory it should work. However, at this time I am not providing support outside of Paper 1.21.x.
+
+You can download this addon from blob.build or follow this link - [https://blob.build/dl/GOAT-Industries](https://blob.build/dl/GOAT-Industries)
